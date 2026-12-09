@@ -1,0 +1,19 @@
+{
+  "n_test": 1886,
+  "accuracy": 0.8944856839872747,
+  "precision_defect": 0.8854667949951877,
+  "recall_defect": 0.92,
+  "f1_defect": 0.9024031387935263,
+  "specificity_no_defect": 0.8656884875846501,
+  "macro_f1": 0.8937866819184019,
+  "roc_auc": 0.9618069977426635,
+  "average_precision": 0.964862041334583,
+  "confusion_matrix": {
+    "TN": 767,
+    "FP": 119,
+    "FN": 80,
+    "TP": 920
+  },
+  "false_negative_rate": 0.08,
+  "false_positive_rate": 0.1343115124153499
+}
